@@ -1,0 +1,86 @@
+{
+  "dashboard": {
+    "states": [
+      {
+        "label": "{{tank.value}}",
+        "alternatives": [
+          {
+            "key": "low",
+            "value": "{{i18n.attributes.tank.i18n.value.low.label}}"
+          },
+          {
+            "key": "enough",
+            "value": "{{i18n.attributes.tank.i18n.value.enough.label}}"
+          },
+          {
+            "key": "check",
+            "value": "{{i18n.attributes.tank.i18n.value.check.label}}"
+          },
+          {
+            "key": "unknown",
+            "value": "{{i18n.attributes.tank.i18n.value.unknown.label}}"
+          }
+        ]
+      }
+    ],
+    "actions": []
+  },
+  "detailView": [
+    {
+      "label": "{{i18n.attributes.tank.label}}",
+      "displayType": "state",
+      "state": {
+        "alternatives": [
+          {
+            "key": "low",
+            "value": "{{i18n.attributes.tank.i18n.value.low.label}}"
+          },
+          {
+            "key": "enough",
+            "value": "{{i18n.attributes.tank.i18n.value.enough.label}}"
+          },
+          {
+            "key": "check",
+            "value": "{{i18n.attributes.tank.i18n.value.check.label}}"
+          },
+          {
+            "key": "unknown",
+            "value": "{{i18n.attributes.tank.i18n.value.unknown.label}}"
+          }
+        ],
+        "label": "{{tank.value}}"
+      }
+    }
+  ],
+  "automation": {
+    "conditions": [
+      {
+        "label": "{{i18n.attributes.tank.label}}",
+        "displayType": "list",
+        "list": {
+          "value": "tank.value",
+          "valueType": "string",
+          "alternatives": [
+            {
+              "key": "low",
+              "value": "{{i18n.attributes.tank.i18n.value.low.label}}"
+            },
+            {
+              "key": "enough",
+              "value": "{{i18n.attributes.tank.i18n.value.enough.label}}"
+            },
+            {
+              "key": "check",
+              "value": "{{i18n.attributes.tank.i18n.value.check.label}}"
+            },
+            {
+              "key": "unknown",
+              "value": "{{i18n.attributes.tank.i18n.value.unknown.label}}"
+            }
+          ]
+        }
+      }
+    ],
+    "actions": []
+  }
+}

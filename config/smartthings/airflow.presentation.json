@@ -1,0 +1,138 @@
+{
+  "dashboard": {
+    "states": [
+      {
+        "label": "{{airflow.value}}",
+        "alternatives": [
+          {
+            "key": "auto",
+            "value": "{{i18n.attributes.airflow.i18n.value.auto.label}}"
+          },
+          {
+            "key": "low",
+            "value": "{{i18n.attributes.airflow.i18n.value.low.label}}"
+          },
+          {
+            "key": "medium",
+            "value": "{{i18n.attributes.airflow.i18n.value.medium.label}}"
+          },
+          {
+            "key": "high",
+            "value": "{{i18n.attributes.airflow.i18n.value.high.label}}"
+          }
+        ]
+      }
+    ],
+    "actions": []
+  },
+  "detailView": [
+    {
+      "label": "{{i18n.attributes.airflow.label}}",
+      "displayType": "list",
+      "list": {
+        "state": {
+          "value": "airflow.value",
+          "valueType": "string",
+          "alternatives": [
+            {
+              "key": "auto",
+              "value": "{{i18n.attributes.airflow.i18n.value.auto.label}}"
+            },
+            {
+              "key": "low",
+              "value": "{{i18n.attributes.airflow.i18n.value.low.label}}"
+            },
+            {
+              "key": "medium",
+              "value": "{{i18n.attributes.airflow.i18n.value.medium.label}}"
+            },
+            {
+              "key": "high",
+              "value": "{{i18n.attributes.airflow.i18n.value.high.label}}"
+            }
+          ]
+        },
+        "command": {
+          "name": "setAirflow",
+          "alternatives": [
+            {
+              "key": "auto",
+              "value": "{{i18n.attributes.airflow.i18n.value.auto.label}}"
+            },
+            {
+              "key": "low",
+              "value": "{{i18n.attributes.airflow.i18n.value.low.label}}"
+            },
+            {
+              "key": "medium",
+              "value": "{{i18n.attributes.airflow.i18n.value.medium.label}}"
+            },
+            {
+              "key": "high",
+              "value": "{{i18n.attributes.airflow.i18n.value.high.label}}"
+            }
+          ],
+          "argumentType": "string"
+        }
+      }
+    }
+  ],
+  "automation": {
+    "conditions": [
+      {
+        "label": "{{i18n.attributes.airflow.label}}",
+        "displayType": "list",
+        "list": {
+          "value": "airflow.value",
+          "valueType": "string",
+          "alternatives": [
+            {
+              "key": "auto",
+              "value": "{{i18n.attributes.airflow.i18n.value.auto.label}}"
+            },
+            {
+              "key": "low",
+              "value": "{{i18n.attributes.airflow.i18n.value.low.label}}"
+            },
+            {
+              "key": "medium",
+              "value": "{{i18n.attributes.airflow.i18n.value.medium.label}}"
+            },
+            {
+              "key": "high",
+              "value": "{{i18n.attributes.airflow.i18n.value.high.label}}"
+            }
+          ]
+        }
+      }
+    ],
+    "actions": [
+      {
+        "label": "{{i18n.attributes.airflow.label}}",
+        "displayType": "list",
+        "list": {
+          "command": "setAirflow",
+          "alternatives": [
+            {
+              "key": "auto",
+              "value": "{{i18n.attributes.airflow.i18n.value.auto.label}}"
+            },
+            {
+              "key": "low",
+              "value": "{{i18n.attributes.airflow.i18n.value.low.label}}"
+            },
+            {
+              "key": "medium",
+              "value": "{{i18n.attributes.airflow.i18n.value.medium.label}}"
+            },
+            {
+              "key": "high",
+              "value": "{{i18n.attributes.airflow.i18n.value.high.label}}"
+            }
+          ],
+          "argumentType": "string"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "schema_version": 2,
+  "manufacturer": "ZEROWELL",
+  "model": "ZWH-820WI_V3",
+  "product_id": "kah29v0h4wdut7pc",
+  "friendly_name": "제로웰 가습기 (ZWH-820WI_V3)",
+  "tuya_categories": ["jsq", "kj", "cs"],
+  "notes": "Locked from live ZWH-820WI_V3 (product_id=kah29v0h4wdut7pc) Tuya Thing Model (16 DPs).",
+  "datapoints": {
+    "power": {
+      "description": "전원 On/Off (总开关)",
+      "dp_id": 1,
+      "code": "switch",
+      "candidate_codes": ["switch", "power"],
+      "type": "bool"
+    },
+    "speed": {
+      "description": "가습 풍량/운전 단계 (Low / Medium / Turbo + Auto)",
+      "dp_id": 23,
+      "code": "level",
+      "candidate_codes": ["level", "fan_speed_enum", "spray_mode"],
+      "type": "enum",
+      "steps": 3,
+      "manual_enum_values": ["Low", "Medium", "Turbo"],
+      "auto_enum_value": "Auto"
+    },
+    "clean_mode": {
+      "description": "자동 습도/청정 모드 (DP 23 level == 'Auto')",
+      "dp_id": 23,
+      "code": "level",
+      "candidate_codes": ["level", "mode", "work_mode"],
+      "type": "enum",
+      "active_enum_candidates": ["Auto", "auto", "clean", "smart"],
+      "inactive_enum_candidates": ["Medium", "manual", "normal"]
+    },
+    "sleep_mode": {
+      "description": "취침/수면 모드 (睡眠)",
+      "dp_id": 16,
+      "code": "sleep",
+      "candidate_codes": ["sleep"],
+      "type": "bool"
+    },
+    "child_lock": {
+      "description": "차일드락 버튼 잠금 (童锁开关)",
+      "dp_id": 29,
+      "code": "child_lock",
+      "candidate_codes": ["child_lock", "lock"],
+      "type": "bool"
+    },
+    "timer": {
+      "description": "내장 타이머 설정 시간",
+      "dp_id": 19,
+      "code": "countdown_set",
+      "type": "enum",
+      "enum_values": ["cancel", "1h", "2h", "3h", "4h", "5h", "6h"]
+    },
+    "display_enabled": {
+      "description": "본체 디스플레이 (false = 켜짐, true = 꺼짐)",
+      "dp_id": 102,
+      "code": "switch_8",
+      "type": "bool"
+    },
+    "humidity_adjustment": {
+      "description": "습도 표시 보정",
+      "dp_id": 104,
+      "code": "adjust_humidity",
+      "type": "enum",
+      "enum_values": ["minus_30p", "minus_20p", "minus_10p", "normal", "plus_10p", "plus_15p"]
+    },
+    "mute": {
+      "description": "버튼음 음소거 (true = 음소거, false = 버튼음 사용)",
+      "dp_id": 101,
+      "code": "switch_1",
+      "candidate_codes": ["switch_1", "mute"],
+      "type": "bool"
+    },
+    "display_brightness": {
+      "description": "무드등 밝기 (Low / Medium / High / Off / Auto)",
+      "dp_id": 103,
+      "code": "ramp_rate",
+      "candidate_codes": ["ramp_rate"],
+      "type": "enum",
+      "enum_values": ["Low", "Medium", "High", "Off", "Auto"]
+    },
+    "auto_target_humidity": {
+      "description": "자동 모드 목표 습도 (50 / 55 / 60 / 65 / 70%)",
+      "dp_id": 105,
+      "code": "auto_humidity_adj",
+      "candidate_codes": ["auto_humidity_adj", "humidity_set"],
+      "type": "enum",
+      "enum_values": ["50", "55", "60", "65", "70"]
+    },
+    "current_humidity": {
+      "description": "현재 실내 습도 (%, scale=1 -> 597 = 59.7%)",
+      "dp_id": 14,
+      "code": "humidity_current",
+      "candidate_codes": ["humidity_current", "current_humidity"],
+      "type": "value",
+      "min": 0,
+      "max": 1000,
+      "scale": 1
+    },
+    "current_temperature": {
+      "description": "현재 실내 온도 (℃, scale=1 -> 229 = 22.9℃)",
+      "dp_id": 10,
+      "code": "temp_current",
+      "candidate_codes": ["temp_current", "temp_indoor"],
+      "type": "value",
+      "min": 0,
+      "max": 500,
+      "scale": 1
+    },
+    "tvoc_ppb": {
+      "description": "실내 TVOC 농도 (ppb)",
+      "dp_id": 32,
+      "code": "tvoc",
+      "candidate_codes": ["tvoc"],
+      "type": "value"
+    },
+    "air_quality": {
+      "description": "실내 공기질 등급 (great / mild / good / medium / severe)",
+      "dp_id": 106,
+      "code": "tvoc_quality_value",
+      "candidate_codes": ["tvoc_quality_value", "air_quality"],
+      "type": "enum"
+    },
+    "filter_life": {
+      "description": "필터 수명 (워셔블 필터 미사용 시 0 반환)",
+      "dp_id": 33,
+      "code": "filter_life",
+      "candidate_codes": ["filter_life"],
+      "type": "value",
+      "replace_threshold": 10,
+      "ignore_zero_as_unused": true
+    },
+    "water_shortage": {
+      "description": "고장/물 부족 비트맵 (bit0: lack_water, bit1: safety_switch_error)",
+      "dp_id": 22,
+      "code": "fault",
+      "candidate_codes": ["fault", "water_shortage"],
+      "type": "bitmap",
+      "fault_bit_labels": ["lack_water", "safety_switch_error", "water", "tank"]
+    }
+  }
+}

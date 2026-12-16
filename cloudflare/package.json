@@ -1,0 +1,1 @@
+{"name":"nuckelavee-worker","private":true,"type":"module","scripts":{"check":"tsc --noEmit","test":"node --experimental-strip-types --test test/*.test.ts","deploy":"wrangler deploy"},"devDependencies":{"@cloudflare/workers-types":"^4.20260702.1","@types/node":"^22.20.8","typescript":"^5.9.3","wrangler":"^4.173.1"}}

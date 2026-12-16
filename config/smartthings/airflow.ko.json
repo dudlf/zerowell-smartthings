@@ -1,0 +1,26 @@
+{
+  "tag": "ko",
+  "label": "풍량",
+  "attributes": {
+    "airflow": {
+      "label": "풍량",
+      "displayTemplate": "{{device.label}} {{attribute}} {{value}}",
+      "i18n": {
+        "value": {
+          "auto": {
+            "label": "자동풍"
+          },
+          "low": {
+            "label": "1단"
+          },
+          "medium": {
+            "label": "2단"
+          },
+          "high": {
+            "label": "3단"
+          }
+        }
+      }
+    }
+  }
+}

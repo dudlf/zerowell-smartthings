@@ -1,0 +1,5 @@
+name: "ZEROWELL Humidifier (ZWH-820WI_V3 Local LAN)"
+packageKey: "com.zerowell.nuckelavee.lan"
+permissions:
+  lan: {}
+  discovery: {}

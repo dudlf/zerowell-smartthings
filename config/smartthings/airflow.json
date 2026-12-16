@@ -1,0 +1,45 @@
+{
+  "name": "Zerowell Airflow",
+  "attributes": {
+    "airflow": {
+      "schema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "enum": [
+              "auto",
+              "low",
+              "medium",
+              "high"
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "value"
+        ]
+      },
+      "setter": "setAirflow"
+    }
+  },
+  "commands": {
+    "setAirflow": {
+      "arguments": [
+        {
+          "name": "airflow",
+          "schema": {
+            "type": "string",
+            "enum": [
+              "auto",
+              "low",
+              "medium",
+              "high"
+            ]
+          },
+          "optional": false
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "tag": "en",
+  "label": "Airflow",
+  "attributes": {
+    "airflow": {
+      "label": "Airflow",
+      "displayTemplate": "{{device.label}} {{attribute}} {{value}}",
+      "i18n": {
+        "value": {
+          "auto": {
+            "label": "Auto"
+          },
+          "low": {
+            "label": "Level 1"
+          },
+          "medium": {
+            "label": "Level 2"
+          },
+          "high": {
+            "label": "Level 3"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,50 @@
+name: ZEROWELL ZWH-820WI_V3 Humidifier v4
+components:
+  - id: main
+    label: 가습기 본체
+    capabilities:
+      - id: switch
+        version: 1
+      - id: relativeHumidityMeasurement
+        version: 1
+      - id: temperatureMeasurement
+        version: 1
+      - id: tvocMeasurement
+        version: 1
+      - id: airQualityHealthConcern
+        version: 1
+      - id: YOUR_NAMESPACE.zerowellAirflow
+        version: 1
+      - id: YOUR_NAMESPACE.zerowellSleep
+        version: 1
+      - id: YOUR_NAMESPACE.zerowellLock
+        version: 1
+      - id: YOUR_NAMESPACE.zerowellTimer
+        version: 1
+      - id: YOUR_NAMESPACE.zerowellTarget
+        version: 1
+      - id: YOUR_NAMESPACE.zerowellLight
+        version: 1
+      - id: YOUR_NAMESPACE.zerowellMute
+        version: 1
+      - id: YOUR_NAMESPACE.zerowellOffset
+        version: 1
+      - id: YOUR_NAMESPACE.zerowellDisplay
+        version: 1
+      - id: YOUR_NAMESPACE.zerowellTank
+        version: 1
+      - id: filterStatus
+        version: 1
+      - id: refresh
+        version: 1
+      - id: healthCheck
+        version: 1
+    categories:
+      - name: Humidifier
+metadata:
+  deviceType: Humidifier
+  deviceTypeId: Humidifier
+  ocfDeviceType: x.com.st.d.humidifier
+  integrationType: cloud
+  mainState: main~switch~1
+  mainAction: main~switch~1

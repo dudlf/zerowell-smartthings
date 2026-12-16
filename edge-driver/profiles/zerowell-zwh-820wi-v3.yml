@@ -1,0 +1,89 @@
+name: zerowell-zwh-820wi-v3
+components:
+  - id: main
+    label: 가습기 본체
+    capabilities:
+      - id: switch
+        version: 1
+      - id: relativeHumidityMeasurement
+        version: 1
+      - id: temperatureMeasurement
+        version: 1
+      - id: tvocMeasurement
+        version: 1
+      - id: airQualityHealthConcern
+        version: 1
+      - id: airPurifierFanMode
+        version: 1
+      - id: fanSpeed
+        version: 1
+      - id: filterStatus
+        version: 1
+      - id: refresh
+        version: 1
+    categories:
+      - name: Humidifier
+  - id: cleanMode
+    label: 자동(청정)모드
+    capabilities:
+      - id: switch
+        version: 1
+    categories:
+      - name: Switch
+  - id: sleepMode
+    label: 수면모드
+    capabilities:
+      - id: switch
+        version: 1
+    categories:
+      - name: Switch
+  - id: childLock
+    label: 차일드락
+    capabilities:
+      - id: switch
+        version: 1
+    categories:
+      - name: Switch
+  - id: waterTank
+    label: 물부족·안전감지
+    capabilities:
+      - id: waterSensor
+        version: 1
+    categories:
+      - name: LeakSensor
+preferences:
+  - name: ipAddress
+    title: "가습기 고정 IP 주소"
+    description: "공유기 DHCP 고정 할당된 ZWH-820WI_V3 로컬 IP (예: 192.168.0.50)"
+    required: true
+    preferenceType: string
+    definition:
+      stringType: text
+      default: ""
+  - name: tuyaDeviceId
+    title: "Tuya Device ID"
+    description: "ZWH-820WI_V3 Device ID"
+    required: true
+    preferenceType: string
+    definition:
+      stringType: text
+      default: ""
+  - name: localKey
+    title: "Tuya Local Key (16바이트)"
+    description: "`nuckelavee inspect --show-local-key` 명령으로 추출한 16자 Local Key"
+    required: true
+    preferenceType: string
+    definition:
+      stringType: password
+      minLength: 16
+      maxLength: 16
+      default: ""
+  - name: protocolVersion
+    title: "Tuya LAN 프로토콜 버전"
+    required: true
+    preferenceType: enumeration
+    definition:
+      options:
+        "3.3": "Protocol v3.3"
+        "3.4": "Protocol v3.4"
+      default: "3.3"

@@ -1,0 +1,26 @@
+{
+  "tag": "ko",
+  "label": "수위센서",
+  "attributes": {
+    "tank": {
+      "label": "수위센서",
+      "displayTemplate": "{{device.label}} {{attribute}} {{value}}",
+      "i18n": {
+        "value": {
+          "low": {
+            "label": "물 부족"
+          },
+          "enough": {
+            "label": "물 충분"
+          },
+          "check": {
+            "label": "본체 결합 확인"
+          },
+          "unknown": {
+            "label": "확인 불가"
+          }
+        }
+      }
+    }
+  }
+}
